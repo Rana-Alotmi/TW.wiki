@@ -4,7 +4,10 @@
 
 Welcome to the TW wiki!
 
+[my 
 
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
+
+![image](https://github.com/Rana-Alotmi/TW/blob/main/Picture1.jpg)
